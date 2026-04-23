@@ -1,0 +1,3 @@
+[console_scripts]
+screenshot-framer = screenshot_framer.cli:main
+
