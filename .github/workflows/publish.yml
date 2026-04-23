@@ -29,6 +29,14 @@ jobs:
         build
         --user
         
+    - name: Dynamically update version in setup.py
+      run: |
+        TAG_NAME="${{ github.event.release.tag_name }}"
+        # Strip the leading 'v' if it exists (e.g., v0.3.0 -> 0.3.0)
+        VERSION="${TAG_NAME#v}"
+        sed -i "s/version=\".*\"/version=\"$VERSION\"/" setup.py
+        echo "Updated setup.py to version $VERSION"
+        
     - name: Build a binary wheel and a source tarball
       run: >-
         python -m
