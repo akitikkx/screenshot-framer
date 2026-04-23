@@ -5,7 +5,7 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="screenshot-framer",
-    version="0.2.0",
+    version="0.3.0",
     author="Ahmed Tikiwa",
     author_email="hello@ahmedtikiwa.com",
     description="A robust, Pillow-based alternative to fastlane frameit for composing premium mobile marketing screenshots.",
