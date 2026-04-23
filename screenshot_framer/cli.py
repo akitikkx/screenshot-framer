@@ -12,11 +12,14 @@ def get_default_config():
         "title_color": "#ffffff",
         "keyword_color": "#c8c8c8",
         "device_radius_phone": 80,
+        "device_radius_seven_inch": 70,
         "device_radius_tablet": 60,
         "shadow_radius": 50,
         "shadow_opacity": 150,
         "fallback_title": "Upnext",
-        "default_disclaimer": ""
+        "default_disclaimer": "",
+        "screenshot_scale": 0.70,
+        "exclude_files": ["01_dashboard.png"]
     }
 
 def main():
